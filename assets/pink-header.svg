@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img" aria-label="Khushi Kushwaha — software developer">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#fff1f6"/>
+    <stop offset=".48" stop-color="#f8c6dc"/>
+    <stop offset="1" stop-color="#df83ad"/>
+  </linearGradient>
+  <linearGradient id="ink" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#692c49"/>
+    <stop offset="1" stop-color="#a13e70"/>
+  </linearGradient>
+  <filter id="glow"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect width="1200" height="280" rx="28" fill="url(#bg)"/>
+<circle cx="1050" cy="65" r="116" fill="#fff" opacity=".18"/>
+<circle cx="1120" cy="230" r="150" fill="#9d3e6b" opacity=".12"/>
+<circle cx="165" cy="240" r="118" fill="#fff" opacity=".15"/>
+<path d="M0 218 C170 170 245 293 405 232 S710 180 870 236 S1080 285 1200 210 V280 H0Z" fill="#fff" opacity=".20"/>
+<g fill="none" stroke="#fff" stroke-width="3" opacity=".8">
+  <path d="M90 64 l8 18 18 8-18 8-8 18-8-18-18-8 18-8z"/>
+  <path d="M1020 45 l6 14 14 6-14 6-6 14-6-14-14-6 14-6z"/>
+  <path d="M1090 160 l5 12 12 5-12 5-5 12-5-12-12-5 12-5z"/>
+</g>
+<g fill="#fff" opacity=".78">
+ <circle cx="240" cy="55" r="4"/><circle cx="290" cy="92" r="3"/><circle cx="920" cy="70" r="4"/>
+ <circle cx="980" cy="230" r="3"/><circle cx="140" cy="180" r="3"/><circle cx="740" cy="35" r="3"/>
+</g>
+<g filter="url(#glow)" fill="#fff" opacity=".9">
+ <path d="M114 142 q16 -24 32 0 q16 -24 32 0 q0 22 -32 38 q-32 -16 -32 -38z" opacity=".65"/>
+ <path d="M1014 104 q12 -18 24 0 q12 -18 24 0 q0 17 -24 29 q-24 -12 -24 -29z" opacity=".55"/>
+</g>
+<text x="600" y="120" text-anchor="middle" font-family="Trebuchet MS,Arial,sans-serif" font-size="58" font-weight="800" letter-spacing="2" fill="url(#ink)">KHUSHI KUSHWAHA</text>
+<text x="600" y="164" text-anchor="middle" font-family="Trebuchet MS,Arial,sans-serif" font-size="21" font-weight="700" letter-spacing="3" fill="#71344f">MCA  •  NIT KURUKSHETRA</text>
+<text x="600" y="205" text-anchor="middle" font-family="Trebuchet MS,Arial,sans-serif" font-size="18" fill="#71344f">JAVA  ✦  BACKEND DEVELOPMENT  ✦  DSA</text>
+<path d="M455 228 H745" stroke="#fff" stroke-width="2" stroke-linecap="round" opacity=".8"/>
+</svg>
