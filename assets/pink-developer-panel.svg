@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="540" viewBox="0 0 720 540">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff0f6"/><stop offset=".52" stop-color="#f5bfd2"/><stop offset="1" stop-color="#c65378"/></linearGradient>
+  <linearGradient id="screen" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#311524"/><stop offset="1" stop-color="#6d2b49"/></linearGradient>
+  <pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.5" fill="#fff" opacity=".45"/></pattern>
+</defs>
+<rect width="720" height="540" rx="30" fill="url(#bg)"/>
+<rect width="720" height="540" rx="30" fill="url(#dots)"/>
+<circle cx="580" cy="105" r="54" fill="#fff" opacity=".35"/>
+<circle cx="580" cy="105" r="37" fill="#f8d6e3"/>
+<path d="M555 105h50M580 80v50" stroke="#c65378" stroke-width="4" stroke-linecap="round" opacity=".65"/>
+<rect x="56" y="48" width="608" height="390" rx="22" fill="#fff8fb" stroke="#fff" stroke-width="5"/>
+<rect x="56" y="48" width="608" height="48" rx="22" fill="#702d46"/>
+<rect x="56" y="76" width="608" height="20" fill="#702d46"/>
+<circle cx="85" cy="72" r="7" fill="#ff8fb1"/><circle cx="110" cy="72" r="7" fill="#ffd1df"/><circle cx="135" cy="72" r="7" fill="#f4a6c2"/>
+<text x="360" y="78" text-anchor="middle" font-family="monospace" font-size="18" font-weight="700" fill="#fff0f5">khushi@pink-lab ~</text>
+<rect x="82" y="120" width="260" height="275" rx="16" fill="url(#screen)"/>
+<text x="106" y="157" font-family="monospace" font-size="15" fill="#ffb9d0">$ whoami</text>
+<text x="106" y="196" font-family="monospace" font-size="25" font-weight="700" fill="#fff0f5">Khushi</text>
+<text x="106" y="224" font-family="monospace" font-size="18" fill="#f7b9d0">MCA · NIT KKR</text>
+<text x="106" y="276" font-family="monospace" font-size="15" fill="#ffb9d0">> java developer in progress</text>
+<text x="106" y="305" font-family="monospace" font-size="15" fill="#ffb9d0">> learning by building</text>
+<text x="106" y="334" font-family="monospace" font-size="15" fill="#ffb9d0">> powered by chai + curiosity</text>
+<rect x="106" y="356" width="11" height="20" rx="2" fill="#ff9fbd"/>
+<g transform="translate(382 132)">
+  <rect x="0" y="0" width="242" height="156" rx="14" fill="#f8dce7" stroke="#e58ca7" stroke-width="3"/>
+  <text x="20" y="30" font-family="monospace" font-size="14" font-weight="700" fill="#702d46">pink stack.json</text>
+  <text x="20" y="63" font-family="monospace" font-size="15" fill="#c65378">{</text>
+  <text x="34" y="88" font-family="monospace" font-size="14" fill="#702d46">"language": "Java",</text>
+  <text x="34" y="112" font-family="monospace" font-size="14" fill="#702d46">"focus": "backend",</text>
+  <text x="34" y="136" font-family="monospace" font-size="14" fill="#702d46">"mood": "pink"</text>
+  <text x="20" y="153" font-family="monospace" font-size="15" fill="#c65378">}</text>
+</g>
+<g transform="translate(395 320)">
+  <rect x="0" y="0" width="214" height="74" rx="14" fill="#702d46"/>
+  <text x="18" y="28" font-family="monospace" font-size="14" fill="#f8c8dc">CURRENT STATUS</text>
+  <text x="18" y="54" font-family="monospace" font-size="20" font-weight="700" fill="#fff0f5">building.exe ✦</text>
+</g>
+<text x="360" y="492" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="700" letter-spacing="4" fill="#702d46">CODE • CREATE • REPEAT</text>
+</svg>
