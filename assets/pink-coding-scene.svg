@@ -1,0 +1,190 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="560" viewBox="0 0 1400 560" role="img" aria-labelledby="title desc">
+<title id="title">Khushi Kushwaha — Pink coding studio</title>
+<desc id="desc">An animated blush-pink coding studio with floating cherry blossom petals, glowing lights, a developer at her desk, a cat, and Khushi's profile introduction.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#ffe3ef"/><stop offset=".48" stop-color="#f58ab7"/><stop offset="1" stop-color="#d83e87"/>
+  </linearGradient>
+  <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#fff0f6"/><stop offset="1" stop-color="#f5bdd4"/>
+  </linearGradient>
+  <linearGradient id="screen" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#38263f"/><stop offset="1" stop-color="#58344f"/>
+  </linearGradient>
+  <linearGradient id="pink" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#f6a9c8"/><stop offset="1" stop-color="#c85b8d"/>
+  </linearGradient>
+  <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%">
+    <feGaussianBlur in="SourceAlpha" stdDeviation="12"/><feOffset dy="10"/><feComponentTransfer><feFuncA type="linear" slope=".16"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <filter id="glow" x="-80%" y="-80%" width="260%" height="260%">
+    <feGaussianBlur stdDeviation="5" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <clipPath id="window"><rect x="806" y="80" width="506" height="260" rx="24"/></clipPath>
+</defs>
+
+<rect width="1400" height="560" rx="34" fill="url(#bg)"/>
+<circle cx="123" cy="76" r="92" fill="#fff" opacity=".25"/>
+<circle cx="1296" cy="478" r="125" fill="#bd5d8c" opacity=".11"/>
+<path d="M0 456C185 414 290 487 470 448s300-30 430 11 326 25 500-22v123H0Z" fill="#fff" opacity=".28"/>
+
+<!-- soft decorative stars -->
+<g fill="#fff" filter="url(#glow)">
+  <path d="M115 104l8 19 19 8-19 8-8 19-8-19-19-8 19-8z" opacity=".8"/>
+  <path d="M700 74l6 15 15 6-15 6-6 15-6-15-15-6 15-6z" opacity=".8"/>
+  <path d="M1324 116l6 15 15 6-15 6-6 15-6-15-15-6 15-6z" opacity=".7"/>
+  <circle cx="752" cy="191" r="4"/><circle cx="108" cy="348" r="4"/><circle cx="1290" cy="360" r="3"/>
+</g>
+
+<!-- floating petals -->
+<g fill="#fff" opacity=".9">
+  <path d="M0 -7C10 -18 19 -5 7 3C2 7 -3 2 0 -7Z" transform="translate(744 169)">
+    <animateTransform attributeName="transform" type="translate" values="744 169;756 118;744 169" dur="8s" repeatCount="indefinite"/>
+  </path>
+  <path d="M0 -7C10 -18 19 -5 7 3C2 7 -3 2 0 -7Z" transform="translate(760 270) rotate(35)">
+    <animateTransform attributeName="transform" type="translate" values="760 270;730 205;760 270" dur="10s" repeatCount="indefinite"/>
+  </path>
+  <path d="M0 -7C10 -18 19 -5 7 3C2 7 -3 2 0 -7Z" transform="translate(1332 248) rotate(65)">
+    <animateTransform attributeName="transform" type="translate" values="1332 248;1302 180;1332 248" dur="9s" repeatCount="indefinite"/>
+  </path>
+</g>
+
+<!-- left title panel -->
+<g>
+  <rect x="62" y="66" width="650" height="424" rx="30" fill="url(#panel)" opacity=".82" filter="url(#shadow)"/>
+  <rect x="96" y="101" width="260" height="39" rx="20" fill="#f4c3d7"/>
+  <circle cx="118" cy="120" r="5" fill="#b84c7d"/>
+  <text x="135" y="126" font-family="Trebuchet MS,Arial,sans-serif" font-size="15" font-weight="700" letter-spacing="1.4" fill="#763a58">MCA • NIT KURUKSHETRA</text>
+  <text x="98" y="226" font-family="Trebuchet MS,Arial,sans-serif" font-size="61" font-weight="800" letter-spacing="1" fill="#6a2d4a">KHUSHI</text>
+  <text x="98" y="292" font-family="Trebuchet MS,Arial,sans-serif" font-size="61" font-weight="800" letter-spacing="1" fill="#bd5687">KUSHWAHA</text>
+  <text x="102" y="342" font-family="Trebuchet MS,Arial,sans-serif" font-size="22" font-weight="700" fill="#76415c">JAVA  /  BACKEND  /  DSA</text>
+  <text x="102" y="382" font-family="Trebuchet MS,Arial,sans-serif" font-size="18" fill="#8e6179">Learning by building. Growing with every commit.</text>
+  <rect x="100" y="415" width="355" height="42" rx="21" fill="#7d3457"/>
+  <text x="124" y="442" font-family="Trebuchet MS,Arial,sans-serif" font-size="16" font-weight="700" fill="#fff">BUILD  ·  LEARN  ·  REPEAT</text>
+  <g transform="translate(525 405)">
+    <path d="M0 0C12 -18 24 -18 36 0C24 18 12 18 0 0Z" fill="#df8eae"/>
+    <path d="M18 -20C30 -38 42 -38 54 -20C42 -2 30 -2 18 -20Z" fill="#f4bad0"/>
+    <path d="M36 0C48 -18 60 -18 72 0C60 18 48 18 36 0Z" fill="#c85b8d"/>
+    <circle cx="36" cy="-7" r="7" fill="#fff1f6"/>
+  </g>
+</g>
+
+<!-- room window -->
+<g filter="url(#shadow)">
+  <rect x="786" y="62" width="558" height="299" rx="28" fill="#fff8fb" opacity=".88"/>
+  <g clip-path="url(#window)">
+    <rect x="806" y="80" width="506" height="260" fill="#f28bb9"/>
+    <rect x="806" y="80" width="506" height="140" fill="#cc4f91"/>
+    <path d="M806 209L882 165 941 196 1002 134 1072 195 1141 150 1213 200 1312 160V340H806Z" fill="#87375f" opacity=".65"/>
+    <path d="M806 242L866 202 916 235 990 188 1044 238 1109 206 1190 251 1266 207 1312 231V340H806Z" fill="#5b2b52" opacity=".72"/>
+    <circle cx="1217" cy="131" r="32" fill="#ffe7a8" opacity=".9"/>
+    <g fill="#fff" opacity=".75"><circle cx="884" cy="128" r="3"/><circle cx="955" cy="115" r="4"/><circle cx="1091" cy="140" r="3"/><circle cx="1261" cy="95" r="3"/></g>
+    <path d="M1245 80C1196 110 1202 172 1144 196C1212 187 1247 155 1278 115Z" fill="#713052" opacity=".45"/>
+    <path d="M1248 120C1208 106 1196 95 1181 81M1236 143C1194 136 1175 140 1154 159M1251 132C1282 103 1294 99 1312 95" stroke="#76506e" stroke-width="8" stroke-linecap="round" fill="none"/>
+    <g fill="#f9e6ef">
+      <circle cx="1183" cy="86" r="10"/><circle cx="1201" cy="104" r="13"/><circle cx="1170" cy="113" r="9"/>
+      <circle cx="1278" cy="103" r="11"/><circle cx="1296" cy="116" r="13"/><circle cx="1260" cy="128" r="10"/>
+    </g>
+    <path d="M1058 80V340M806 211H1312" stroke="#fff4f8" stroke-width="9" opacity=".8"/>
+  </g>
+  <rect x="806" y="80" width="506" height="260" rx="24" fill="none" stroke="#fff" stroke-width="5"/>
+</g>
+
+<!-- wall glow and heart -->
+<g filter="url(#glow)">
+  <path d="M875 139C858 119 830 135 847 158L875 181L902 158C920 135 891 119 875 139Z" fill="none" stroke="#fff5fa" stroke-width="5">
+    <animate attributeName="opacity" values=".55;1;.55" dur="3s" repeatCount="indefinite"/>
+  </path>
+</g>
+
+<!-- desk -->
+<g filter="url(#shadow)">
+  <rect x="772" y="385" width="572" height="21" rx="10" fill="#8d4a68"/>
+  <rect x="808" y="404" width="16" height="97" rx="8" fill="#a75c7e"/>
+  <rect x="1300" y="404" width="16" height="97" rx="8" fill="#a75c7e"/>
+  <path d="M785 406H1342" stroke="#fff" stroke-width="3" opacity=".4"/>
+</g>
+
+<!-- second monitor -->
+<g filter="url(#shadow)">
+  <rect x="1024" y="243" width="248" height="133" rx="12" fill="#59364f"/>
+  <rect x="1034" y="253" width="228" height="111" rx="7" fill="url(#screen)"/>
+  <g stroke-linecap="round" stroke-width="4">
+    <path d="M1052 272h64M1052 289h130M1068 306h89M1052 323h111M1068 340h55" stroke="#ee9bbd"/>
+    <path d="M1124 272h95M1191 289h48M1165 306h58M1177 323h44" stroke="#9fd8d0"/>
+    <path d="M1052 289h13M1110 340h47" stroke="#f6d487"/>
+  </g>
+  <rect x="1167" y="345" width="5" height="10" fill="#fff">
+    <animate attributeName="opacity" values="1;0;1" dur=".9s" repeatCount="indefinite"/>
+  </rect>
+  <path d="M1129 377h40l12 8h-64Z" fill="#a96b87"/>
+</g>
+
+<!-- laptop -->
+<g filter="url(#shadow)">
+  <rect x="850" y="300" width="184" height="112" rx="10" fill="#70445f"/>
+  <rect x="859" y="309" width="166" height="91" rx="5" fill="url(#screen)"/>
+  <g stroke-linecap="round" stroke-width="3">
+    <path d="M874 325h49M874 338h95M887 351h59M874 364h82M887 378h61" stroke="#e99bb9"/>
+    <path d="M927 325h76M978 338h27M954 351h49M967 364h39" stroke="#96d8cb"/>
+  </g>
+  <rect x="1009" y="382" width="4" height="11" fill="#fff">
+    <animate attributeName="opacity" values="1;0;1" dur="1.1s" repeatCount="indefinite"/>
+  </rect>
+  <path d="M839 412H1045L1027 422H856Z" fill="#c77e9e"/>
+</g>
+
+<!-- character chair and silhouette -->
+<g filter="url(#shadow)">
+  <path d="M900 422C890 388 906 360 943 355H1002C1033 368 1040 405 1025 446L1005 500H913Z" fill="#9c4d79"/>
+  <path d="M920 445C899 420 895 390 915 368C938 346 991 350 1007 375C1022 401 1011 429 990 445L977 500H930Z" fill="#472c47"/>
+  <!-- head / hair from behind -->
+  <ellipse cx="965" cy="284" rx="57" ry="69" fill="#3c293c"/>
+  <path d="M916 278C901 231 930 207 969 211C1012 216 1033 250 1015 300C1008 326 1002 351 983 362C967 374 938 353 927 337C911 315 911 300 916 278Z" fill="#3d2a3e"/>
+  <path d="M915 283C882 263 892 216 924 206C943 189 987 197 1006 216C1030 241 1025 270 1015 291C1013 249 997 224 967 224C940 225 923 242 915 283Z" fill="#51354b"/>
+  <!-- pink bow -->
+  <path d="M955 230C924 199 895 211 909 237C922 255 944 246 955 235C970 252 992 256 1000 236C1008 212 978 203 955 230Z" fill="#ed9abd" stroke="#fbd8e6" stroke-width="3"/>
+  <circle cx="956" cy="234" r="8" fill="#fff0f6"/>
+  <path d="M956 242C944 261 942 276 947 286M960 242C969 262 974 271 970 287" stroke="#e892b4" stroke-width="7" stroke-linecap="round"/>
+  <!-- headphones -->
+  <path d="M911 275C905 211 1021 203 1018 276" fill="none" stroke="#f4bfd3" stroke-width="12"/>
+  <rect x="900" y="260" width="20" height="43" rx="9" fill="#d66f9b"/>
+  <rect x="1008" y="261" width="20" height="43" rx="9" fill="#d66f9b"/>
+  <!-- hoodie -->
+  <path d="M922 347C888 356 875 383 877 423L912 445L1011 445C1030 411 1022 370 995 349C975 370 944 372 922 347Z" fill="#e98fb5"/>
+  <path d="M920 364L944 402L966 370L992 405" fill="none" stroke="#f7c1d5" stroke-width="8" stroke-linecap="round"/>
+  <!-- arms, hands typing -->
+  <path d="M896 387C868 393 860 410 872 426L930 419L944 403L925 391Z" fill="#ef9cbd"/>
+  <path d="M1001 386C1020 392 1044 402 1049 420L1016 432L980 413Z" fill="#ef9cbd"/>
+  <path d="M915 413l30 -7 18 9M1000 411l-20 9 -20 -4" stroke="#f7c4d7" stroke-width="5" stroke-linecap="round"/>
+</g>
+
+<!-- mug and plant -->
+<g>
+  <path d="M790 365h46v26c0 12-9 18-23 18s-23-6-23-18Z" fill="#fff0f6" stroke="#bd7895" stroke-width="3"/>
+  <path d="M836 373c22 -3 23 22 1 24" fill="none" stroke="#bd7895" stroke-width="5"/>
+  <path d="M812 361c-8 -13-3 -22 3 -25 9 12 4 21-3 25Z" fill="#d66f9b"/>
+  <path d="M1219 379h62l-8 29h-46Z" fill="#c96f97"/>
+  <path d="M1251 380c-30 -10-27-41-12-52 13 15 17 28 12 52ZM1254 380c-3-30 22-47 38-41-1 18-13 35-38 41ZM1250 380c-17-24-8-50 5-55 11 18 7 38-5 55Z" fill="#719b83"/>
+  <path d="M1251 380v-43" stroke="#50745f" stroke-width="4"/>
+</g>
+
+<!-- cat on desk -->
+<g filter="url(#shadow)">
+  <ellipse cx="1133" cy="378" rx="46" ry="17" fill="#fff0f5"/>
+  <path d="M1098 377C1095 351 1112 338 1134 344C1155 350 1167 373 1152 385C1132 398 1101 393 1098 377Z" fill="#fff3f7"/>
+  <path d="M1106 350l-5-22 22 11M1141 344l17-17 3 28" fill="#fff3f7" stroke="#e7b8c9" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M1112 367q8 8 16 0M1138 367q8 8 16 0" fill="none" stroke="#7e526a" stroke-width="3" stroke-linecap="round"/>
+  <path d="M1129 372l5 4 5-4" fill="#d66f9b"/>
+  <path d="M1168 375c25-8 29 18 12 21" fill="none" stroke="#fff0f5" stroke-width="8" stroke-linecap="round">
+    <animateTransform attributeName="transform" type="rotate" values="0 1168 375;18 1168 375;0 1168 375;-12 1168 375;0 1168 375" dur="3.5s" repeatCount="indefinite"/>
+  </path>
+</g>
+
+<!-- twinkling ambient lights -->
+<g fill="#fff4fa" filter="url(#glow)">
+ <circle cx="825" cy="365" r="4"><animate attributeName="opacity" values=".3;1;.3" dur="2.2s" repeatCount="indefinite"/></circle>
+ <circle cx="1072" cy="378" r="3"><animate attributeName="opacity" values=".2;1;.2" dur="1.8s" repeatCount="indefinite"/></circle>
+ <circle cx="1320" cy="378" r="4"><animate attributeName="opacity" values="1;.2;1" dur="2.6s" repeatCount="indefinite"/></circle>
+</g>
+</svg>

@@ -1,36 +1,43 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img" aria-label="Khushi Kushwaha — software developer">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="270" viewBox="0 0 1200 270" role="img" aria-label="Khushi Kushwaha — MCA student at NIT Kurukshetra">
 <defs>
-  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-    <stop offset="0" stop-color="#fff1f6"/>
-    <stop offset=".48" stop-color="#f8c6dc"/>
-    <stop offset="1" stop-color="#df83ad"/>
-  </linearGradient>
-  <linearGradient id="ink" x1="0" y1="0" x2="1" y2="0">
-    <stop offset="0" stop-color="#692c49"/>
-    <stop offset="1" stop-color="#a13e70"/>
-  </linearGradient>
-  <filter id="glow"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7d174d"/><stop offset=".48" stop-color="#c42b73"/><stop offset="1" stop-color="#f05b9b"/></linearGradient>
+ <linearGradient id="card" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff7fb"/><stop offset="1" stop-color="#ffd7e8"/></linearGradient>
+ <filter id="shine"><feGaussianBlur stdDeviation="7"/></filter>
 </defs>
-<rect width="1200" height="280" rx="28" fill="url(#bg)"/>
-<circle cx="1050" cy="65" r="116" fill="#fff" opacity=".18"/>
-<circle cx="1120" cy="230" r="150" fill="#9d3e6b" opacity=".12"/>
-<circle cx="165" cy="240" r="118" fill="#fff" opacity=".15"/>
-<path d="M0 218 C170 170 245 293 405 232 S710 180 870 236 S1080 285 1200 210 V280 H0Z" fill="#fff" opacity=".20"/>
-<g fill="none" stroke="#fff" stroke-width="3" opacity=".8">
-  <path d="M90 64 l8 18 18 8-18 8-8 18-8-18-18-8 18-8z"/>
-  <path d="M1020 45 l6 14 14 6-14 6-6 14-6-14-14-6 14-6z"/>
-  <path d="M1090 160 l5 12 12 5-12 5-5 12-5-12-12-5 12-5z"/>
+<rect width="1200" height="270" rx="24" fill="url(#bg)"/>
+<path d="M0 209C205 174 291 257 462 214S766 171 922 222s218 7 278-10v58H0Z" fill="#5b103b" opacity=".28"/>
+<circle cx="1050" cy="68" r="145" fill="#fff" opacity=".07"/>
+<circle cx="1110" cy="225" r="90" fill="#fff" opacity=".08"/>
+<circle cx="520" cy="0" r="170" fill="#ffbdd8" opacity=".07"/>
+<g fill="none" stroke="#fff" stroke-width="2" opacity=".45">
+ <path d="M72 56l6 15 15 6-15 6-6 15-6-15-15-6 15-6z"/>
+ <path d="M675 43l5 12 12 5-12 5-5 12-5-12-12-5 12-5z"/>
+ <path d="M748 208l4 9 9 4-9 4-4 9-4-9-9-4 9-4z"/>
 </g>
-<g fill="#fff" opacity=".78">
- <circle cx="240" cy="55" r="4"/><circle cx="290" cy="92" r="3"/><circle cx="920" cy="70" r="4"/>
- <circle cx="980" cy="230" r="3"/><circle cx="140" cy="180" r="3"/><circle cx="740" cy="35" r="3"/>
+<g fill="#fff" opacity=".6"><circle cx="140" cy="187" r="3"/><circle cx="700" cy="112" r="3"/><circle cx="632" cy="190" r="2.5"/><circle cx="1135" cy="105" r="3"/></g>
+<text x="92" y="104" font-family="Arial,Helvetica,sans-serif" font-size="58" font-weight="800" letter-spacing="1.5" fill="#fff">KHUSHI KUSHWAHA</text>
+<text x="98" y="145" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="700" letter-spacing="2.3" fill="#ffe5ef">MCA  •  NIT KURUKSHETRA</text>
+<rect x="96" y="177" width="335" height="44" rx="22" fill="#fff0f6" opacity=".97"/>
+<text x="119" y="205" font-family="Arial,Helvetica,sans-serif" font-size="16" font-weight="800" letter-spacing="1.3" fill="#7d174d">JAVA  ✦  BACKEND  ✦  DSA</text>
+<g transform="translate(855 51)">
+ <rect x="0" y="0" width="260" height="158" rx="18" fill="url(#card)" opacity=".97"/>
+ <rect x="14" y="14" width="232" height="130" rx="10" fill="#33192f"/>
+ <circle cx="31" cy="30" r="4" fill="#ff8dbb"/><circle cx="45" cy="30" r="4" fill="#ffc36d"/><circle cx="59" cy="30" r="4" fill="#9ae2cb"/>
+ <g stroke-linecap="round" stroke-width="5">
+  <path d="M32 55h81M32 75h127M32 95h100M32 115h150" stroke="#f77caf"/>
+  <path d="M122 55h74M171 75h52M143 95h80M193 115h30" stroke="#91dbcd"/>
+ </g>
+ <rect x="205" y="126" width="4" height="13" fill="#fff">
+  <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/>
+ </rect>
 </g>
-<g filter="url(#glow)" fill="#fff" opacity=".9">
- <path d="M114 142 q16 -24 32 0 q16 -24 32 0 q0 22 -32 38 q-32 -16 -32 -38z" opacity=".65"/>
- <path d="M1014 104 q12 -18 24 0 q12 -18 24 0 q0 17 -24 29 q-24 -12 -24 -29z" opacity=".55"/>
+<g fill="#fff0f6">
+ <path d="M792 101c-17-20-44 2-26 21l26 23 26-23c18-19-9-41-26-21z" opacity=".9">
+  <animateTransform attributeName="transform" type="translate" values="0 0;0 -7;0 0" dur="3s" repeatCount="indefinite"/>
+ </path>
+ <path d="M1146 48c-9-11-23 1-14 12l14 12 14-12c9-11-5-23-14-12z" opacity=".65">
+  <animate attributeName="opacity" values=".4;1;.4" dur="2.4s" repeatCount="indefinite"/>
+ </path>
 </g>
-<text x="600" y="120" text-anchor="middle" font-family="Trebuchet MS,Arial,sans-serif" font-size="58" font-weight="800" letter-spacing="2" fill="url(#ink)">KHUSHI KUSHWAHA</text>
-<text x="600" y="164" text-anchor="middle" font-family="Trebuchet MS,Arial,sans-serif" font-size="21" font-weight="700" letter-spacing="3" fill="#71344f">MCA  •  NIT KURUKSHETRA</text>
-<text x="600" y="205" text-anchor="middle" font-family="Trebuchet MS,Arial,sans-serif" font-size="18" fill="#71344f">JAVA  ✦  BACKEND DEVELOPMENT  ✦  DSA</text>
-<path d="M455 228 H745" stroke="#fff" stroke-width="2" stroke-linecap="round" opacity=".8"/>
+<path d="M30 248H1170" stroke="#fff" stroke-width="1" opacity=".2"/>
 </svg>
