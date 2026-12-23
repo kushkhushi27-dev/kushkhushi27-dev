@@ -1,189 +1,247 @@
- <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&height=240&color=0:080506,35:31070D,70:780F20,100:B51F35&text=KHUSHI%20KUSHWAHA&fontColor=F2DADD&fontSize=46&fontAlignY=48&desc=ENGINEERING%20THE%20IDEAS%20THAT%20MATTER&descSize=11&descAlignY=68&animation=fadeIn" width="100%"/>
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=venom&height=280&color=0:050505,25:180609,60:580B19,100:990F28&text=KHUSHI%20KUSHWAHA&fontColor=F4E8E9&fontSize=52&fontAlignY=42&desc=BUILDING%20WITH%20INTENTION.%20GROWING%20WITH%20DISCIPLINE.&descSize=12&descAlignY=62&animation=fadeIn" width="100%"/>
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=2600&pause=800&color=C42D45&center=true&vCenter=true&width=650&lines=MCA+%40+NIT+KURUKSHETRA;SOFTWARE+DEVELOPMENT;JAVA+%2F+BACKEND+%2F+FULL+STACK;IDEAS+INTO+ENGINEERED+REALITY" alt="Animated introduction"/>
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=400&size=15&duration=3500&pause=1000&color=C44758&center=true&vCenter=true&width=650&lines=MCA+%40+NIT+KURUKSHETRA;JAVA+%2F+BACKEND+DEVELOPMENT;DATA+STRUCTURES+%26+ALGORITHMS;BUILDING.+BREAKING.+REBUILDING." alt="Typing introduction"/>
+<a href="https://github.com/kushkhushi27-dev"><img src="https://img.shields.io/badge/GITHUB-11080A?style=for-the-badge&logo=github&logoColor=C42D45"/></a>
+<a href="https://www.linkedin.com/in/khushkhushi27/"><img src="https://img.shields.io/badge/LINKEDIN-11080A?style=for-the-badge&logo=linkedin&logoColor=C42D45"/></a>
+<a href="https://leetcode.com/u/kushkhushi/"><img src="https://img.shields.io/badge/LEETCODE-11080A?style=for-the-badge&logo=leetcode&logoColor=C42D45"/></a>
 
 <br/><br/>
 
-<a href="https://github.com/kushkhushi27-dev"><img src="https://img.shields.io/badge/GITHUB-10090B?style=flat-square&logo=github&logoColor=B83A4B"/></a>
-&nbsp;
-<a href="https://www.linkedin.com/in/kushkhushi27/"><img src="https://img.shields.io/badge/LINKEDIN-10090B?style=flat-square&logo=linkedin&logoColor=B83A4B"/></a>
-&nbsp;
-<a href="https://leetcode.com/u/kushkhushi/"><img src="https://img.shields.io/badge/LEETCODE-10090B?style=flat-square&logo=leetcode&logoColor=B83A4B"/></a>
-
-<br/><br/>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:B51F35,50:4D111B,100:080506&section=header" width="80%"/>
-
-`SOFTWARE ENGINEERING` &nbsp; / &nbsp; `PROBLEM SOLVING` &nbsp; / &nbsp; `CREATIVE THINKING`
+**DISCIPLINE OVER MOOD · EXECUTION OVER EXCUSES · PROGRESS OVER PERFECTION**
 
 </div>
 
-<br/>
+---
 
-## 01 — THE DEVELOPER
+<div align="center">
 
-> *Somewhere between logic and imagination, there's always something worth building.*
+<img src="https://capsule-render.vercel.app/api?type=rect&height=45&color=0:16080C,50:701329,100:16080C&text=01%20%2F%20THE%20MINDSET&fontColor=F4E8E9&fontSize=18&animation=fadeIn" width="100%"/>
 
-I'm **Khushi Kushwaha**, an MCA student at **National Institute of Technology, Kurukshetra** with an interest in software engineering, backend development and problem solving.
+*Not here to look busy. Here to build things that matter.*
 
-I enjoy exploring how software works beneath the interface — designing systems, working with databases, developing applications and continuously improving my engineering fundamentals.
+</div>
+
+I'm **Khushi Kushwaha**, an MCA student at **National Institute of Technology, Kurukshetra**, interested in software engineering and building practical applications.
+
+I enjoy working across the stack — designing interfaces, implementing application logic, structuring databases, and developing backend systems.
 
 | | |
-|:---|:---|
-| `EDUCATION` | MCA — NIT Kurukshetra |
-| `PRIMARY LANGUAGE` | Java |
-| `FOCUS` | Backend Engineering & DSA |
-| `EXPLORING` | Spring Boot, SQL, REST APIs, OOP |
-| `TOOLS` | Git, GitHub, VS Code, MySQL Workbench |
+|---|---|
+| **Education** | MCA · NIT Kurukshetra |
+| **Primary language** | Java |
+| **Interests** | Backend Engineering · DSA · Databases |
+| **Currently exploring** | Spring Boot · SQL · REST APIs · OOP |
+| **Development tools** | Git · GitHub · VS Code |
 
-<br/>
+<div align="center">
 
-## 02 — SELECTED WORKS
+> *"Quiet confidence. Relentless execution."*
 
-*An archive of ideas translated into applications.*
+> *"I don't compete for attention. I compete with my yesterday."*
 
-<table>
-<tr>
-<td width="50%" valign="top">
+</div>
 
-**01. STUDYBUDDY**
+---
 
-<img src="https://img.shields.io/badge/PRODUCTIVITY-6D1727?style=flat-square"/>
+<div align="center">
 
-A student productivity platform for study planning, focus sessions, academic updates and progress tracking.
+<img src="https://capsule-render.vercel.app/api?type=rect&height=45&color=0:16080C,50:701329,100:16080C&text=02%20%2F%20SELECTED%20WORKS&fontColor=F4E8E9&fontSize=18&animation=fadeIn" width="100%"/>
 
-`REACT` `NODE.JS` `EXPRESS` `MONGODB`
+*Six projects. Six problems approached with an engineering mindset.*
 
-<a href="https://github.com/kushkhushi27-dev/StudyBuddy">↗ VIEW REPOSITORY</a>
+</div>
 
-</td>
-<td width="50%" valign="top">
+### 01 — CashFlowAI
+**AI-powered financial forecasting and decision support**
 
-**02. DOTODAY**
+An intelligent financial analysis platform designed to turn transaction data into forecasts, explainable insights, and scenario-based decisions.
 
-<img src="https://img.shields.io/badge/COLLABORATION-6D1727?style=flat-square"/>
+- Cash flow prediction using machine learning.
+- Data preprocessing and model evaluation.
+- SHAP-based explainability to understand model predictions.
+- What-if analysis for exploring financial scenarios.
+- Monte Carlo simulations for risk analysis.
+- Interactive dashboard with visual insights.
 
-A collaborative task management platform featuring Kanban workflows, workspaces and real-time updates.
+**Stack:** `Python` `Scikit-learn` `SHAP` `Plotly` `Streamlit`
 
-`REACT` `TYPESCRIPT` `FIREBASE`
+[↗ Explore repository](https://github.com/kushkhushi27-dev/CashFlowAI)
 
-<a href="https://github.com/kushkhushi27-dev/DoToday">↗ REPOSITORY</a> · <a href="https://dotoday-ruby.vercel.app/">LIVE DEMO</a>
+---
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+### 02 — Pocketopia
+**Your finances. Your adventure. Your progression.**
 
-**03. SMART WASTE MANAGEMENT**
+A gamified, pixel-art RPG personal finance manager that transforms everyday money tracking into an interactive progression experience.
 
-<img src="https://img.shields.io/badge/SUSTAINABILITY-6D1727?style=flat-square"/>
+- Income and expense tracking.
+- Savings goals and quests.
+- OCR-powered receipt scanning.
+- Recurring bills and payment schedules.
+- XP, levels, streaks, and achievements.
+- Mood tracking and emotional spending insights.
+- Financial dashboard and transaction history.
 
-Waste-bin monitoring, locality alerts, map-based locations and collection route planning.
+**Stack:** `Java 17+` `Spring Boot` `Spring Security` `JWT` `MySQL` `React` `Vite` `Tailwind CSS`
 
-`NODE.JS` `EXPRESS` `MONGODB`
+[↗ Explore repository](https://github.com/kushkhushi27-dev/Pocketopia)
 
-<a href="https://github.com/kushkhushi27-dev/smart-waste-management">↗ VIEW REPOSITORY</a>
+---
 
-</td>
-<td width="50%" valign="top">
+### 03 — DoToday
+**From scattered tasks to organized execution.**
 
-**04. POCKETOPIA**
+A collaborative task and workspace management platform built around team coordination, task visibility, and productivity tracking.
 
-<img src="https://img.shields.io/badge/FINTECH-6D1727?style=flat-square"/>
+- Firebase authentication with Google sign-in.
+- Task creation, assignment, and prioritization.
+- Drag-and-drop Kanban workflow.
+- Collaborative workspaces and member delegation.
+- Threaded task discussions and activity tracking.
+- Productivity analytics and calendar views.
+- Dark/light themes and PWA support.
 
-A game-inspired personal finance tracker for managing income, expenses, bills and savings goals.
+**Stack:** `React 19` `TypeScript` `Vite` `Tailwind CSS` `Firebase Auth` `Cloud Firestore`
 
-`JAVA` `SPRING BOOT` `MYSQL` `REACT`
+[↗ Source code](https://github.com/kushkhushi27-dev/DoToday) · [↗ Live demo](https://dotoday-ruby.vercel.app/)
 
-<a href="https://github.com/kushkhushi27-dev/Pocketopia">↗ VIEW REPOSITORY</a>
+---
 
-</td>
-</tr>
-<tr>
-<td colspan="2" valign="top">
+### 04 — StudyBuddy
+**A smarter space for focused learning.**
 
-**05. KRISHNA MUSEUM DIGITAL ARCHIVE**
+An intelligent student productivity platform combining study sessions, goal tracking, and personalized productivity features.
 
-<img src="https://img.shields.io/badge/DIGITAL_ARCHIVE-6D1727?style=flat-square"/>
+- Focused study sessions.
+- AI-powered recommendations.
+- Goal tracking and progress monitoring.
+- Journaling and productivity analytics.
+- Smart reminders to support consistent learning.
 
-A digital artifact archive with administrative management and knowledge representation.
+[↗ Explore repository](https://github.com/kushkhushi27-dev/StudyBuddy)
 
-`JAVA` `MYSQL` `APACHE JENA` `RDF`
+---
 
-<a href="https://github.com/kushkhushi27-dev/Krishna-Museum-Digital-Archive">↗ VIEW REPOSITORY</a>
+### 05 — Smart Waste Management
+**Smarter monitoring. Better collection planning.**
 
-</td>
-</tr>
-</table>
+A location-aware waste management platform designed to monitor bins, generate alerts, and support more efficient waste collection.
 
-<br/>
+- Waste-bin monitoring using simulated IoT sensor readings.
+- Automated alerts when bin thresholds are reached.
+- Map-based collection location tracking.
+- Route planning with distance and time estimates.
+- SMS and email notification integrations.
+- Collection scheduling support.
 
-## 03 — THE ARSENAL
+**Stack:** `Node.js` `Express` `MongoDB` `Google Maps` `Twilio` `Nodemailer`
 
-*Languages, frameworks and tools in my development environment.*
+[↗ Explore repository](https://github.com/kushkhushi27-dev/smart-waste-management)
+
+---
+
+### 06 — Krishna Museum Digital Archive
+**Preserving heritage through digital organization.**
+
+A Java-based digital archive for Krishna Museum, Kurukshetra, focused on organizing and browsing museum artifacts.
+
+- Digital artifact browsing.
+- Category-wise organization.
+- MySQL-backed data management.
+- Administrative management functionality.
+
+**Stack:** `Java` `MySQL`
+
+[↗ Explore repository](https://github.com/kushkhushi27-dev/Krishna-Museum-Digital-Archive)
+
+---
+
+<div align="center">
+
+*The work speaks. The repositories tell the story.*
+
+<a href="https://github.com/kushkhushi27-dev?tab=repositories">
+<img src="https://img.shields.io/badge/EXPLORE_ALL_REPOSITORIES-8F142B?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</div>
+
+---
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=rect&height=45&color=0:16080C,50:701329,100:16080C&text=03%20%2F%20THE%20TOOLKIT&fontColor=F4E8E9&fontSize=18&animation=fadeIn" width="100%"/>
+
+</div>
 
 **LANGUAGES**
 
-<img src="https://skillicons.dev/icons?i=java,c,python,mysql&theme=dark" />
+<img src="https://skillicons.dev/icons?i=java,python,c,mysql&theme=dark"/>
 
 **BACKEND & DATABASES**
 
-<img src="https://skillicons.dev/icons?i=spring,nodejs,express,mongodb&theme=dark" />
+<img src="https://skillicons.dev/icons?i=spring,nodejs,express,mongodb,mysql,firebase&theme=dark"/>
 
-**FRONTEND & TOOLS**
+**FRONTEND**
 
-<img src="https://skillicons.dev/icons?i=html,css,js,react,ts,git,github,vscode&theme=dark" />
+<img src="https://skillicons.dev/icons?i=html,css,js,react,ts,vite,tailwind&theme=dark"/>
 
-<br/>
+**TOOLS**
 
-## 04 — THE CODE LOG
+<img src="https://skillicons.dev/icons?i=git,github,vscode,idea&theme=dark"/>
 
-*Every commit leaves a trace.*
+---
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=kushkhushi27-dev&show_icons=true&hide_border=true&bg_color=0D080A&title_color=C44758&icon_color=B51F35&text_color=D8C2C6&ring_color=B51F35"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&height=45&color=0:16080C,50:701329,100:16080C&text=04%20%2F%20THE%20ACTIVITY%20LOG&fontColor=F4E8E9&fontSize=18&animation=fadeIn" width="100%"/>
 
-<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=kushkhushi27-dev&theme=dark&hide_border=true&background=0D080A&ring=B51F35&fire=C44758&currStreakLabel=C44758&sideLabels=D8C2C6&dates=806A70"/>
+*Consistency leaves a trace.*
+
+<br/>
+
+<img src="https://github-readme-stats.vercel.app/api?username=kushkhushi27-dev&show_icons=true&hide_border=true&bg_color=0D080A&title_color=C42D45&icon_color=9F1830&text_color=E4D1D5&ring_color=B51F35" width="49%"/>
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=kushkhushi27-dev&theme=dark&hide_border=true&background=0D080A&ring=B51F35&fire=C42D45&currStreakLabel=C42D45&sideLabels=E4D1D5&dates=806A70" width="49%"/>
 
 <br/><br/>
 
-<img width="55%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kushkhushi27-dev&layout=compact&hide_border=true&bg_color=0D080A&title_color=C44758&text_color=D8C2C6"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kushkhushi27-dev&layout=compact&hide_border=true&bg_color=0D080A&title_color=C42D45&text_color=E4D1D5" width="55%"/>
 
 <br/><br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=kushkhushi27-dev&bg_color=0D080A&color=C44758&line=B51F35&point=E6C5CA&area=true&area_color=4D111B&hide_border=true" width="100%"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=kushkhushi27-dev&bg_color=0D080A&color=C42D45&line=9F1830&point=F1CDD3&area=true&area_color=42111A&hide_border=true" width="100%"/>
 
 </div>
 
-<br/>
-
-## 05 — BEYOND THE REPOSITORY
+---
 
 <div align="center">
 
-**THE NEXT COMMIT IS ALWAYS THE MOST INTERESTING ONE.**
+<img src="https://capsule-render.vercel.app/api?type=rect&height=45&color=0:16080C,50:701329,100:16080C&text=05%20%2F%20THE%20NEXT%20CHAPTER&fontColor=F4E8E9&fontSize=18&animation=fadeIn" width="100%"/>
 
 <br/>
 
-<a href="https://github.com/kushkhushi27-dev/leetcode-solutions">LEETCODE SOLUTIONS / JAVA PRACTICE ↗</a>
+> *"Be so consistent that your results become impossible to ignore."*
+
+<br/>
+
+<a href="https://github.com/kushkhushi27-dev"><img src="https://img.shields.io/badge/GITHUB-11080A?style=for-the-badge&logo=github&logoColor=C42D45"/></a>
+<a href="https://www.linkedin.com/in/khushkhushi27/"><img src="https://img.shields.io/badge/LINKEDIN-11080A?style=for-the-badge&logo=linkedin&logoColor=C42D45"/></a>
+<a href="https://leetcode.com/u/kushkhushi/"><img src="https://img.shields.io/badge/LEETCODE-11080A?style=for-the-badge&logo=leetcode&logoColor=C42D45"/></a>
 
 <br/><br/>
 
-<a href="https://github.com/kushkhushi27-dev">GITHUB</a>
-&nbsp; / &nbsp;
-<a href="https://www.linkedin.com/in/kushkhushi27/">LINKEDIN</a>
-&nbsp; / &nbsp;
-<a href="https://leetcode.com/u/kushkhushi/">LEETCODE</a>
+**LESS TALK. MORE BUILDS.**
 
-<br/><br/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=140&section=footer&color=0:080506,50:400B17,100:9F1830" width="100%"/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=140&section=footer&color=0:080506,45:390B13,100:9C172D"/>
-
-<sub>© KHUSHI KUSHWAHA · DESIGNED IN DARKNESS, BUILT WITH LOGIC.</sub>
+<sub>CRIMSON ARCHIVE · KHUSHI KUSHWAHA</sub>
 
 </div>
