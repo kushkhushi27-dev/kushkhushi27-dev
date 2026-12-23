@@ -216,7 +216,6 @@ A Java-based digital archive for Krishna Museum, Kurukshetra, focused on organiz
 
 <br/><br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=kushkhushi27-dev&bg_color=0D080A&color=C42D45&line=9F1830&point=F1CDD3&area=true&area_color=42111A&hide_border=true" width="100%"/>
 
 </div>
 
